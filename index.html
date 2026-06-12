@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mihajlo 💙 Una</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ff9eb5,#ffd4e0,#ffeef4);
+overflow-x:hidden;
+color:white;
+text-align:center;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+h1{
+font-family:"Dancing Script",cursive;
+font-size:70px;
+margin-top:50px;
+}
+
+.subtitle{
+font-size:22px;
+margin-top:10px;
+}
+
+.typing{
+margin-top:40px;
+font-size:20px;
+line-height:40px;
+}
+
+.counter{
+margin-top:50px;
+font-size:28px;
+}
+
+.gallery{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:250px;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 0 30px rgba(255,255,255,.5);
+}
+
+button{
+margin-top:60px;
+padding:20px 40px;
+border:none;
+background:white;
+color:#ff4f81;
+font-size:22px;
+border-radius:50px;
+cursor:pointer;
+}
+
+#secret{
+display:none;
+margin-top:60px;
+font-size:25px;
+line-height:50px;
+}
+
+.reason{
+margin-top:70px;
+font-size:20px;
+line-height:50px;
+}
+
+footer{
+margin-top:100px;
+font-size:30px;
+font-family:"Dancing Script",cursive;
+padding-bottom:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PESMA -->
+<audio autoplay loop controls>
+<source src="tvojaPesma.mp3" type="audio/mpeg">
+</audio>
+
+.heart{
+position:fixed;
+top:-20px;
+font-size:25px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Mihajlo 💙 Una</h1>
+
+<div class="subtitle">
+15.07.2025 💙 Zauvek
+</div>
+
+<div class="typing">
+Hej ljubavi 💙<br><br>
+
+Ako ovo čitaš, znači da si pronašla moje malo iznenađenje.<br><br>
+
+Od kada si ušla u moj život, sve je postalo lepše.<br><br>
+
+Želim da znaš koliko sam ponosan na tebe iz dana u dan💙.<br><br>
+
+Uvek ću te podržavati u svemu što te čini srećnom.<br><br>
+
+Volim te više nego juče, a manje nego sutra.<br><br>
+
+I kada bih mogao da biram hiljadu puta, svaki put bih izabrao tebe.<br><br>
+
+U dobru i u zlu.<br><br>
+
+Jer ne želim samo lepe dane sa tobom.<br>
+
+Želim ceo život sa tobom. 💙
+</div>
+
+<div class="counter">
+⏳ Zajedno smo <span id="days"></span> dana 💙
+</div>
+
+<div class="reason">
+
+<h2>10 razloga zašto te volim 💙</h2><br>
+
+🥰 Tvoj osmeh<br>
+🐴 Tvoju ljubav prema konjima<br>
+💙 Tvoje veliko srce<br>
+😂 Kako me nasmeješ<br>
+🤗 Tvoje zagrljaje<br>
+✨ Način na koji me razumeš<br>
+🌹 Kako brineš o ljudima koje voliš<br>
+🌍 Zato što si moje omiljeno mesto<br>
+💫 Zato što svaki dan činiš posebnim<br>
+♾️ Zato što si jednostavno ti
+
+</div>
+
+<h2 style="margin-top:70px">📸 Naši trenuci</h2>
+
+<div class="gallery">
+<img src="slika1.jpg">
+<img src="slika2.jpg">
+<img src="slika3.jpg">
+<img src="slika4.jpg">
+</div>
+
+<button onclick="showSecret()">
+💙 Klikni ovde 💙
+</button>
+
+<div id="secret">
+
+💙 Za kraj... 💙<br><br>
+
+Ako postoji hiljadu života,<br>
+u svakom bih tražio tebe.<br><br>
+
+Ako postoji hiljadu izbora,<br>
+svaki put bih izabrao tebe.<br><br>
+
+Izvini ako sam nekada naporan,<br>
+znas da ne mislim zlo.<br><br>
+
+Zelim da ti se zahvalim za ovo prelepo vreme <br>
+I zelim da ti kazem hvala, sto si odlucila da budes moja devojka <br><br>
+
+Biraću te celog života,<br>
+u dobru i u zlu.<br><br>
+
+Volim te beskrajno.<br><br>
+
+💙 Tvoj Mihajlo 💙
+
+</div>
+
+<footer>
+Zauvek ti i ja 💙
+</footer>
+
+</div>
+
+<script>
+
+const startDate = new Date("2025-07-15");
+const today = new Date();
+const diff = Math.floor((today-startDate)/(1000*60*60*24));
+
+document.getElementById("days").innerHTML = diff;
+
+function showSecret(){
+document.getElementById("secret").style.display="block";
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💙";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+}
+
+setInterval(createHeart,250);
+
+</script>
+
+</body>
+</html>
